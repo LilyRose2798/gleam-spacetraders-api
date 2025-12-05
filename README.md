@@ -1,4 +1,4 @@
-# spacetraders_sdk
+# spacetraders_api
 
 [![Package Version](https://img.shields.io/hexpm/v/spacetraders_api)](https://hex.pm/packages/spacetraders_api)
 [![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/spacetraders_api/)
