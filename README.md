@@ -1,12 +1,12 @@
 # spacetraders_sdk
 
-[![Package Version](https://img.shields.io/hexpm/v/spacetraders_sdk)](https://hex.pm/packages/spacetraders_sdk)
-[![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/spacetraders_sdk/)
+[![Package Version](https://img.shields.io/hexpm/v/spacetraders_api)](https://hex.pm/packages/spacetraders_api)
+[![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/spacetraders_api/)
 
 ## For specific http client implementations see [spacetraders_api_httpc](https://hexdocs.pm/spacetraders_api_httpc) and [spacetraders_api_fetch](https://hexdocs.pm/spacetraders_api_fetch)
 
 ```sh
-gleam add spacetraders_sdk@1
+gleam add spacetraders_api@1
 ```
 ```gleam
 import spacetraders_api
@@ -28,7 +28,7 @@ pub fn main() -> Nil {
 }
 ```
 
-Further documentation can be found at <https://hexdocs.pm/spacetraders_sdk>.
+Further documentation can be found at <https://hexdocs.pm/spacetraders_api>.
 
 ## Development
 
