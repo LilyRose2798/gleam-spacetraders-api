@@ -6,7 +6,7 @@
 ## For specific http client implementations see [spacetraders_api_httpc](https://hexdocs.pm/spacetraders_api_httpc) and [spacetraders_api_fetch](https://hexdocs.pm/spacetraders_api_fetch)
 
 ```sh
-gleam add spacetraders_api@1
+gleam add spacetraders_api@2
 ```
 ```gleam
 import spacetraders_api
