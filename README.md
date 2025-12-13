@@ -10,20 +10,17 @@ gleam add spacetraders_api@2
 ```
 ```gleam
 import spacetraders_api
-import spacetraders_models/agent_token
+import spacetraders_models
 import gleam/httpc
 
 pub fn main() -> Nil {
-  let assert Ok(agent_token) = agent_token.parse("...")
+  let assert Ok(agent_token) = spacetraders_models.parse_agent_token("...")
   case spacetraders_api.get_account_request(agent_token) |> httpc.send_bits {
     Ok(res) -> {
       echo spacetraders_api.get_account_response(res)
-      Nil
+      todo
     }
-    Error(err) -> {
-      echo err
-      Nil
-    }
+    Error(err) -> todo
   }
 }
 ```
